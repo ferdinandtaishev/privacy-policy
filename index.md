@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated: December 1, 2026**
+**Last updated: December 17, 2026**
 
 ## 1. General Information
 
@@ -85,3 +85,12 @@ For privacy-related questions or requests, please contact:
 **Email:** ferdinandtaishev@gmail.com
 
 **Country:** Ukraine
+
+
+## 10. ProfitWard: Business Simulator — Privacy Choices
+
+ProfitWard provides an optional choice to help improve the game through Google Firebase Analytics. Game analytics is disabled by default and starts only if you actively select the corresponding checkbox in the privacy dialog. Firebase Analytics may process an installation identifier, device and operating system information, approximate region, session information, and game actions. Our custom game events use categories and value ranges and exclude player names, account identifiers, free text and saved-game contents. Advertising ID collection and advertising personalization are disabled for Firebase Analytics.
+
+Advertising, game analytics and crash reporting are independent choices. Unity LevelPlay and Unity Ads are enabled only after the advertising choice and confirmation of age 18 or older. Firebase Crashlytics reports are sent only if you separately enable crash reporting. The game remains available if you decline any of these optional services.
+
+You may change or withdraw advertising and analytics choices at any time in Settings → Tips and privacy → Privacy choices. Withdrawing analytics consent stops new analytics collection and clears unsent game analytics events. You can disable crash reporting in the same settings section. For requests relating to information already processed, use the contact details above.
